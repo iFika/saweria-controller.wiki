@@ -21,6 +21,11 @@ await mouse.move(up(10));
 await mouse.scrollDown(5);
 await mouse.scrollUp(5);
 ```
+### Valorant Auto Chat In Game And Say Gay Text (ValoGayText)
+```js
+await keyboard.pressKey(Key.Enter);
+await keyboard.type("I'am Gay Very Gay Noob!");
+```
 
 
 **Last Update : 20/09/2022**
